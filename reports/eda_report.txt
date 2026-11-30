@@ -1,8 +1,8 @@
-EXPENSEGUARD INDIA - EDA REPORT
-=======================================================
+EXPENSEGUARD INDIA - FINAL INITIAL EDA REPORT
+============================================================
 Observations: 6286
-Columns: 85
 Companies: 1160
+Financial features analysed: 15
 
 REPORTING BASIS:
 basis
@@ -31,66 +31,45 @@ fy
 2025-2026    1688
 Name: count, dtype: int64
 
+DESCRIPTIVE STATISTICS:
+                            count  ...  missing_percent
+revenue_from_operations    6148.0  ...         2.195355
+total_income               6062.0  ...         3.563474
+total_expenses             5465.0  ...        13.060770
+profit_before_tax          6112.0  ...         2.768056
+profit_for_year            5962.0  ...         5.154311
+total_assets               6144.0  ...         2.258988
+total_equity               3616.0  ...        42.475342
+total_current_assets       3132.0  ...        50.174992
+total_current_liabilities  2814.0  ...        55.233853
+non_current_borrowings     3213.0  ...        48.886414
+current_borrowings         3519.0  ...        44.018454
+trade_receivables          4948.0  ...        21.285396
+inventories                4695.0  ...        25.310213
+cash_and_equivalents       4937.0  ...        21.460388
+cfo                        6081.0  ...         3.261215
+
+[15 rows x 10 columns]
+
 MISSING VALUES:
-qc_flags                          6286
-total_assets_raw_before_repair    6286
-profit_discontinued_ops           6066
-total_funds_employed              6034
-profit_continuing_ops             5993
-                                  ... 
-symbol                               0
-period_type                          0
-factor_bs                            0
-factor_pl                            0
-factor_cf                            0
-Length: 85, dtype: int64
+total_current_liabilities    3472
+total_current_assets         3154
+non_current_borrowings       3073
+current_borrowings           2767
+total_equity                 2670
+inventories                  1591
+cash_and_equivalents         1349
+trade_receivables            1338
+total_expenses                821
+profit_for_year               324
+total_income                  224
+cfo                           205
+profit_before_tax             174
+total_assets                  142
+revenue_from_operations       138
+dtype: int64
 
-FINANCIAL SUMMARY STATISTICS:
-                            count  ...           max
-revenue_from_operations    6148.0  ...  1.075675e+06
-total_income               6062.0  ...  1.104637e+06
-total_expenses             5465.0  ...  9.814750e+05
-profit_before_tax          6112.0  ...  1.054768e+09
-profit_for_year            5962.0  ...  9.561000e+04
-total_assets               6144.0  ...  2.178140e+06
-total_equity               3616.0  ...  1.085866e+06
-total_current_assets       3132.0  ...  5.942490e+05
-total_current_liabilities  2814.0  ...  5.412540e+05
-non_current_borrowings     3213.0  ...  2.707510e+05
-current_borrowings         3519.0  ...  1.106310e+05
-trade_receivables          4948.0  ...  6.046126e+04
-inventories                4695.0  ...  1.669410e+05
-cash_and_equivalents       4937.0  ...  1.459770e+05
-cfo                        6081.0  ...  3.168801e+06
-
-[15 rows x 8 columns]
-
-UNIT DISTRIBUTIONS:
-
-declared_unit_bs:
-declared_unit_bs
-lakh        3169
-crore       1771
-million     1077
-rupees       214
-thousand      55
-Name: count, dtype: int64
-
-declared_unit_pl:
-declared_unit_pl
-lakh        3179
-crore       1798
-million     1069
-rupees       202
-thousand      38
-Name: count, dtype: int64
-
-declared_unit_cf:
-declared_unit_cf
-lakh        3080
-crore       1685
-million     1020
-unknown      280
-rupees       170
-thousand      51
-Name: count, dtype: int64
+NOTE:
+Financial values retain their source-reported units.
+Distributions and correlations are preliminary.
+Cross-company comparisons require verified unit standardisation.
