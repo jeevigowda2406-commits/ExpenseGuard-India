@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ExpenseGuard India</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside>
+  <div class="brand"><strong>ExpenseGuard</strong><span>India</span></div>
+  <nav aria-label="Sections">
+    <a href="#ask">Ask</a>
+    <a href="#review">All results</a>
+    <a href="#data">Data and quality</a>
+    <a href="#model">How the AI works</a>
+  </nav>
+  <p class="note">A flag means unusual, not wrong. The auditor decides.</p>
+</aside>
+
+<main>
+  <div id="source" class="source"></div>
+
+  <section id="ask" hidden>
+    <h1>What do you want to review?</h1>
+    <form id="ask-form" class="ask"><label class="sr" for="question">Your request</label>
+      <input id="question" type="text" maxlength="300" placeholder="For example, loss-making companies with weak cash flow" autocomplete="off">
+      <button class="primary" type="submit">Build screen</button></form>
+    <div id="examples" class="examples" aria-label="Examples">
+      <button type="button" data-q="">Where to start</button>
+      <button type="button" data-q="High-risk companies with weak cash flow">High-risk companies with weak cash flow</button>
+      <button type="button" data-q="Why was MTNL flagged and what should I check?">Why was MTNL flagged?</button>
+      <button type="button" data-q="Compare TCS and INFY">Compare TCS and INFY</button>
+      <button type="button" data-q="Audit checklist for insurers">Audit checklist for insurers</button>
+    </div>
+    <div class="made" aria-live="polite"><h2 id="made-title"></h2><p id="reading" class="muted"></p></div>
+    <div id="canvas" class="canvas"></div>
+  </section>
+
+  <section id="review" hidden>
+    <h1>All results</h1>
+    <div class="filters">
+      <label>Search company <input id="search" type="search" placeholder="For example, MTNL" autocomplete="off"></label>
+      <label>Priority <select id="priority">
+        <option value="selected">Selected for review</option><option>High</option><option>Elevated</option><option>Routine</option><option>Not scored</option><option value="">All</option>
+      </select></label>
+      <label>Main reason <select id="reason"></select></label>
+      <button id="export" type="button">Export this list</button>
+    </div>
+    <p id="count" class="muted" aria-live="polite"></p>
+    <div class="scroll"><table>
+      <thead><tr><th>Company</th><th>Year</th><th>Priority</th><th class="n">Score / 100</th><th>Main reason</th><th class="n">Revenue (₹ crore)</th><th class="n">Profit (₹ crore)</th></tr></thead>
+      <tbody id="list"></tbody>
+    </table></div>
+    <button id="more" type="button">Show more</button>
+  </section>
+
+  <section id="data" hidden>
+    <h1>Data and quality</h1>
+    <h2>Screen your own companies</h2>
+    <p>Upload a CSV with one annual statement per row and all amounts in ₹ crore. The file is read in this browser and is not sent anywhere.</p>
+    <div class="drop" id="drop">
+      <label class="button primary" for="file">Choose CSV file</label><input id="file" type="file" accept=".csv,text/csv">
+      <span>or drop it here</span>
+      <button id="template" type="button">Download template</button>
+    </div>
+    <p id="message" role="status"></p>
+    <h2>Data behind the results</h2>
+    <p id="quality-note"></p>
+    <div class="scroll"><table><thead><tr><th>Ratio</th><th class="n">Statements with data</th><th class="n">Coverage</th></tr></thead><tbody id="coverage"></tbody></table></div>
+    <p id="complete"></p>
+    <button id="export-all" type="button">Download all results</button>
+  </section>
+
+  <section id="model" hidden>
+    <h1>How the AI works</h1>
+    <div id="about" class="prose"></div>
+  </section>
+</main>
+
+<dialog id="detail" aria-labelledby="detail-title"><div id="detail-body"></div></dialog>
+<div id="tip" role="tooltip" hidden></div>
+<noscript>ExpenseGuard needs JavaScript to run the model.</noscript>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="planner.js"></script>
+<script src="genui.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
