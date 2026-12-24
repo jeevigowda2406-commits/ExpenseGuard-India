@@ -1,0 +1,77 @@
+EXPENSEGUARD INDIA - CANDIDATE DATA REPORT
+=======================================================
+Original records: 28060
+Records without QC flags: 6286
+Records with QC flags: 21774
+Unflagged fiscal records: 6286
+Duplicate keys in candidate: 0
+
+REPORTING BASIS:
+basis
+standalone      3634
+consolidated    2652
+Name: count, dtype: int64
+
+FINANCIAL YEARS:
+fy
+2009-2010     221
+2010-2011      29
+2011-2012     198
+2012-2013     218
+2013-2014     267
+2014-2015     276
+2015-2016     129
+2016-2017     117
+2017-2018     240
+2018-2019     213
+2019-2020     369
+2020-2021     380
+2021-2022     408
+2022-2023     471
+2023-2024     539
+2024-2025     523
+2025-2026    1688
+Name: count, dtype: int64
+
+
+declared_unit_bs:
+declared_unit_bs
+lakh        3169
+crore       1771
+million     1077
+rupees       214
+thousand      55
+Name: count, dtype: int64
+
+declared_unit_pl:
+declared_unit_pl
+lakh        3179
+crore       1798
+million     1069
+rupees       202
+thousand      38
+Name: count, dtype: int64
+
+declared_unit_cf:
+declared_unit_cf
+lakh        3080
+crore       1685
+million     1020
+unknown      280
+rupees       170
+thousand      51
+Name: count, dtype: int64
+
+Missing values by column:
+symbol                               0
+basis                                0
+fy                                   0
+fy_end_year                          0
+period_type                          0
+                                  ... 
+repayment_borrowings              4037
+total_equity_and_liabilities      1342
+total_funds_employed              6034
+total_assets_raw_before_repair    6286
+xyear_notes                       4926
+Length: 85, dtype: int64

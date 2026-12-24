@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ExpenseGuard: the dataset stays with the team; outputs are rebuilt by the notebook
+data/
+outputs/
